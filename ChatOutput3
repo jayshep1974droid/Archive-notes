@@ -1,29 +1,19 @@
-lets discuss what i noted so far, i only noted overhead view
-the details can be done as soon as we start. and there is a
-few mods i woyld like us to still go through.
+on fast exits, i didnt note it because i dont want
+us to have multiple dugeons or spaces to directly 
+follow each other, especially not in our first mod.
+so staying in the skyrim standard, enter one side exit
+the other would be our atandard for this mod with its addons
 
-multi-mod intergration, all intergration including references 
-and buildup to addons in the first esp.
-adding spells as we've done and for additional requirement because
-of it ease to use
-automatic upgrades with or without gated progression
-creating NPC's and custom skills
-custom skill framework, could be various
-local business influence
-fencing stolen goods
-bulk packaging 
-try to exclude landlord
-never use exact matches over all especially requirements
-quest markets vs no markers
-skillbook dependant upgrades
-dynamic boss encounters
+for tools we use or add, i was thinking it adds to the vault
+to hold them. and by default it can only keep one. so yes i
+suppose we will need to make them unsellable and zero weight
 
-i did not elaborate on any points because most
-can be used in various ways depending in what we
-need. and can also be discussed in detail.
+and yes, we will only work of the Skyrim clock, everything 
+needs to fit even when backdating. this is a extremely important
+part for continuety.
 
-is there anything i missed that can not be categorised 
-within this lets discuss it?
+and brilliant idea! we should create it without needing landlord,
+but make sure to check and support it if they have it. maybe
+an auto detection in fomod? we might add others as well
 
-after we finished we can finalize and create a log
-for it 
+is there something you'd like to discuss before the log?
