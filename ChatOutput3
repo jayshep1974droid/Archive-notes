@@ -1,11 +1,9 @@
-a few questions. lets presume the mod is within Skyrim 
-worldspace and not its own for now
-
-can new spells be created to support the skill tree? with or without ordinator?
-
-can NPC's be created from vanilla only? including traits or "personality"?
-can NPC's be enhanced in those categories and armor and weapons on gated progression?
-
-on multi-mod intergration is it better to create a seperate bsa asset pack and feature pack that can be added to?
-or keep them seperate mods with seperate mod installations. asking because in vortex it gives you the option to reinstall
-but not sure how it handles progress already achieved
+noted. on the fomod and multi-mod intergration.
+my attempt is to reduce using esp slots or multiple
+asset files loading seperately. or would that not have
+an effect? and for example, the 2nd and ongoing mods might
+need features or assets from the first. it would be better
+updating than adding? if the first has to be uninstalled 
+for the updated one to be installed, i would like to
+try and avoid. as well... so effectively is there a way to
+update a current mod that is installed?
