@@ -329,3 +329,27 @@ TOTAL_MODS_CREATED: 11 (Modules A–K + Core 00)
 * [MODLOG-040] DATE=2026-11-27 | MODULAR_ROADSIDE_TRADE_HUB_ARCHITECTURE:
   - Supersedes [MODLOG-030] 5-Site Standalone Rule: Standardize on 3 flat, central curated trade-hub locations (Whiterun Tundra, The Rift, and Falkreath) designed as an open roadside crossroads hub rather than a walled mega-compound.
   - Independent Module Pads: Anchor the hub with the Nine Hold Treasury + Nine Hold Steed Main Depot across the road (Core 00), with adjacent pre-mapped pads for the Hearthfire Publisher & Bookbinder (Module H) and a future Player General Dealer / Stock Retail Shop (paused until Publisher completion).
+### [MODLOG-041] Non-Vanilla Mechanics Study & Architectural Guardrails (Batch 1)
+* **Date:** 2026-12-07
+* **Scope:** Cross-Mod Reference Analysis (*Heart of the Mountain*, *The Chain of Time*, *Harthstone Isles*, *East Empire Expansion*, *Sigil of the Fallen*, *Hestra's Nest*, *The Wheels of Lull*)
+* **Status:** Reference Standards Locked for `GlobalVault_Core` & Future ESL Addons (Current Suite Implementation Parked)
+
+#### 1. Core Architecture & Safe Addon Rules
+* **Shared Master Anchors (`GlobalVault_Core.esp`):** Pre-stage shared `Keyword`s, `GlobalVariable`s, `FormList`s, and sealed expansion load doors in the base ESL so future addon ESLs (`4,096` record cap each) inject content cleanly via Vortex **Replace** or standalone installs without editing visited cells, shifting FormIDs, or touching NavMesh.
+* **Quest & Condition Safety:** Always evaluate item/progress counts with `>=` (never exact `==`). Attach new update logic to fresh `Start Game Enabled` quests or `OnPlayerLoadGame()` version checks rather than adding properties to already-running quests.
+* **Skyrim Master Clock (`GameDaysPassed`):** Anchor all timers, cycles, and backdated ledger events strictly to Skyrim's native clock to guarantee timeline continuity.
+* **Soft-Detection Bridges (No Hard Masters):** Keep *Landlord* (and third-party suites) optional—auto-detect via FOMOD `<fileDependency>` and soft-link at runtime via `Game.GetFormFromFile()`.
+
+#### 2. Cell Layout & Dungeon Flow Standards
+* **Unified Interior First:** Keep primary hub rooms inside one unified interior cell using standard swinging doors; reserve load doors for heavy asset wings or sealed future-addon thresholds.
+* **Single-Pass Dungeon Standard:** Follow vanilla Skyrim dungeon flow (enter one side, loop/exit the other) rather than chained multi-cell dungeon crawls.
+
+#### 3. Vault Tool Protection & Duplicate Loot Rule
+* **Zero-Weight Protected Relics:** Flag utility/puzzle tools with `0` weight and `VendorNoSale` on the Base Form so players can never accidentally sell or brick their last required copy.
+* **Vault-First Duplicate Conversion:** Multiple copies may exist across the world/random loot. The Vault holds `1` registered copy by default; once `VaultHasTool == 1`, any extra copies deposited/checked convert into a sellable salvage/duplicate item (or cash out at the ledger) for bonus gold.
+
+#### 4. Progression, Magic & Economy Hooks (Parked for Addons)
+* **Magic & Custom Skills:** Support custom spells via vanilla keywords (for automatic vanilla/*Ordinator* perk scaling) or standalone **Custom Skill Framework (CSF)** JSON/xEdit trees.
+* **Permanent `OnRead()` Unlocks:** Skill books/schematics flip a permanent hidden `Perk` or `GlobalVariable` on first read so crafting/tempering unlocks persist even if the player shelves the book.
+* **NPCs & Gated Bosses:** Build vanilla-asset NPCs with distinct personalities via `AIDT`/`VTYP`/`CLAS` + conditional dialogue; gate dynamic bosses with `GlobalVariable`/relic checks paired with local discovery clues.
+* **Trade & Influence Extensions:** Support optional stolen-goods fencing via a hired Appraiser/Factor, bulk raw-resource packaging (`COBJ` trade crates), hold-influence fee discounts (linking to **Module F**), and toggleable quest markers.
