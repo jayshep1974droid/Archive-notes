@@ -1,21 +1,11 @@
-Ok, let's put all the current mod creation list on hold for now. 
-will give you feedback on progress as soon as i can.
+a few questions. lets presume the mod is within Skyrim 
+worldspace and not its own for now
 
-the next session would be for information only, and to 
-prevent bloating the file do not update the log unless
-requested. for now i will make notes manually depending on
-what i think we will need for now. it would be for a new mod,
-so to say. 
+can new spells be created to support the skill tree? with or without ordinator?
 
-I'm going to name a few mods, one at a time, lets look at features 
-that they add that is not vanilla. anytging new, or changed.
-not in the creation side but more they dynamic and how things
-work. i would like to create a baseline of what has been done and
-discuss the why and benefits with restrictions because of it.
+can NPC's be created from vanilla only? including traits or "personality"?
+can NPC's be enhanced in those categories and armor and weapons on gated progression?
 
-does that make sense? any questions?
-first mod we looking at is heart of the mountian
-
-please split it in sections to prevent me fromhaving to discuss
-too many points at once. lets take a 3 at a time max and see how 
-it goes.
+on multi-mod intergration is it better to create a seperate bsa asset pack and feature pack that can be added to?
+or keep them seperate mods with seperate mod installations. asking because in vortex it gives you the option to reinstall
+but not sure how it handles progress already achieved
