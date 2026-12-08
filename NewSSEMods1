@@ -353,3 +353,41 @@ TOTAL_MODS_CREATED: 11 (Modules A–K + Core 00)
 * **Permanent `OnRead()` Unlocks:** Skill books/schematics flip a permanent hidden `Perk` or `GlobalVariable` on first read so crafting/tempering unlocks persist even if the player shelves the book.
 * **NPCs & Gated Bosses:** Build vanilla-asset NPCs with distinct personalities via `AIDT`/`VTYP`/`CLAS` + conditional dialogue; gate dynamic bosses with `GlobalVariable`/relic checks paired with local discovery clues.
 * **Trade & Influence Extensions:** Support optional stolen-goods fencing via a hired Appraiser/Factor, bulk raw-resource packaging (`COBJ` trade crates), hold-influence fee discounts (linking to **Module F**), and toggleable quest markers.
+### [MODLOG-042] Crossroads Town Progression, Supply Chain, Guard Tactics & Civic Economy
+* **Date:** 2026-12-08
+* **Scope:** Town & Economy Architecture (*LC Become Lord of Utgard* & *Dragon War* Reference Integration + Core Town Systems)
+* **Status:** Design Locked for `GlobalVault_Core` & Sequential Addon Stages (Current Implementation Parked)
+
+#### 1. Crossroads Site & Flexible Building Progression
+* **Whiterun–Solitude Crossroads Site:** Build along the central crossroads while keeping the main vanilla road corridor and road NavMesh unobstructed (open gates/roadway; buildings set off road shoulders; heavy interiors behind load doors).
+* **Any-Order Modular Construction:** Independent `EnableParent` xMarkers per plot let players build any unlocked shop/home in any order; dependent milestones (Jarl's Longhouse, Outer Walls, City Warehouse) unlock via `GlobalVariable` gates.
+* **Notice-Board Title Deeds:** Purchasing plots/shops via ledger/notice board grants signed physical Title Deeds (`BOOK`/`MISC`) and routes daily gold + physical goods payouts to the Vault/Depot.
+* **Early Seed Loop (Riverwood & Falkreath):** Build Nine Hold Steed (NHS) stalls for temporary buffs, then sell ownership back to NHS for lump-sum seed capital.
+
+#### 2. Physical Supply Chain, Farms, Mines & Specialized Shops
+* **Vault vs. Warehouse Split:** Vault stores gold and relics; separate **Player Warehouse** (early) and **City Warehouse** (post-Jarl) store physical goods and raw materials.
+* **Dependency Ladder:** Vault + Player Warehouse -> **Small Farms** (mandatory food baseline) -> Basic Food/Supply -> Craft & Trade Shops (**Publisher**, **Smith**, **Enchanter**, **General Dealer**, **Hunter Shop**) -> Longhouse & Jarl -> City Warehouse & Festivals.
+* **Specialized Town Shops (Offloading the Vault):**
+  * **Hunter Shop:** Exclusive vendor chest for pelts, antlers, horns, feathers, and raw meat (stripped from General/Inn vendor lists).
+  * **Enchanter Shop:** Houses Soul Gem Combiner, Staff Enchanter, and Arcane Enchanter to keep the Vault focused on treasury/relics.
+* **Small Farms & Open Mines:** Compact, expandable plots (`EnableParent` tiers) populated from master `FormList`s (`GV_MasterCropList`, `GV_MasterOreList`) with FOMOD / `Game.GetFormFromFile()` soft-detection for third-party crops/ores.
+* **Livestock Depletion & Delivery Wait:** Meat deliveries deplete farm livestock markers (`1 cow = 8 meat units`); replacement livestock restocks automatically after a `GameDaysPassed` delivery waiting period (deducting restock cost from farm revenue).
+* **Crate Logistics & Edge-Case Guardrails:** Weight-based crate deliveries (`1 box = X units`) via NPC `Travel` packages with `GameDaysPassed` timeout fallback; overflow crates route to NHS export queues; emergency NHS food imports trigger automatically (with markup) during food deficits while pausing Festivals.
+
+#### 3. Citizen Lifecycle, Worker Mastery & Unified NPC Protection
+* **Employee -> Owner -> Tier Upgrade:** Workers start as employees (Publisher first), buy out shops at revenue thresholds, pay ongoing rent + sales royalties, and upgrade shop/home tiers + `OTFT` outfits.
+* **Social & Household Lifecycle:** Personality tags (`Faction`/`ActorValue`) drive Inn seating groups; compatible NPCs marry (`MarriedCouple` faction + shared house) and enable a pre-placed adopted/household child actor at wealth/happiness milestones.
+* **Farmer & Miner Mastery:** Track `DaysWorked` (`GameDaysPassed`) and `ProductionQuality` (upgraded plots/festivals/seeds) via Custom Skill / `GlobalVariable` for modest yield/value bonuses; worker death resets that plot to Novice baseline and triggers a graveyard headstone + morning funeral `PACK`.
+* **Unified City NPC Protection:** Apply a `0.0` player-damage `Perk` (`GetIsID PlayerRef == 1`) uniformly across all city NPCs, guards, farmers, and miners—preventing player griefing/gear-farming while leaving them vulnerable to enemy raids and wildlife.
+
+#### 4. Guard Ranks, Tactical Combat & Smith-to-Enchanter Pipeline
+* **XP, Ranks & Helmet ID:** Guards earn XP via shifts (`GameDaysPassed`), scheduled training blocks, and raid kills; rank swaps `OTFT` helmets (`Hood/None` -> `Leather/Iron` -> `Steel/Plate` -> `Officer/Plumed`). Top scorer auto-promotes to **Head of Guard** on periodic cycles.
+* **Classes & `CSTY` Combat Positioning:** Split into Warrior (Shield-Wall / Bruiser), Archer (Skirmisher / Marksman), and Mage (Battle-Caster / Support Cleric). Tune `CSTY` strafe/fallback/range values so Warriors screen frontline threats while Archers/Mages kite behind them, with low-health retreat to a central `RegroupMarker`.
+* **Zone-Triggered Redeployment & Militia Reserve:** Gate `TriggerBox`es alert the Head of Guard to reassign excess guards from quiet sectors via `PACK` swaps. Non-combat citizens evacuate indoors (`CityUnderAttack == 1`), while Smiths/able citizens act as a conditional militia reserve only if `ActiveTownGuards < StartingTownGuards`.
+* **Opt-In Scaled Raids & Gear Pipeline:** Guard-Captain-triggered raids (`TownGuardCount >= 1`), scaled to guard headcount/tier. Gear upgrades follow a two-stage `GameDaysPassed` pipeline: **Smith crafts** -> **Enchanter imbues** (tier enchants gated by Walls, Longhouse, and Jarl milestones) -> **1 old set stored** in Vault (transfers to Longhouse Armory once built) and remaining sets sold back to Smith.
+
+#### 5. Fiscal Independence, Loans, Custom Thane Threshold & Audio
+* **City Taxes & Treasury Loans:** Post-Jarl `CityTreasuryGold` funds guard wages/upkeep; Vault/Treasury can issue interest-bearing loans to the city for capital upgrades (foundation for future **Bank** module).
+* **Custom Thane Threshold:** Require a custom favor/contribution total covering every Thane-linked perk, loan, and relief hook before granting the Thane title.
+* **Exterior City Stalls (Optional Endgame):** Keep other holds lightweight via NHS route ledgers; unlock exterior roadside stalls outside select cities only as an optional late-game milestone.
+* **Audio Narration:** Retain external TTS reader as an optional soft-detected dependency (`Game.GetFormFromFile()`) to avoid `.xwm`/`.fuz` audio bloat across addons.
