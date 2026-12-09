@@ -1,47 +1,16 @@
-the publisher can be used by businesses aswell,
-the ledger can be binded into business specific 
-books product stats, supply stats and so on and
-kept at the library to include it in its calculation 
-in supply lines. type of reasoning, and will also
-be books he would read in the library when idling.
+The Json file/s could be split and contain different 
+sections if needed instead of a single files, NPC's, 
+business, city type of thing. 
 
-all citizens that live in the city will pay personal 
-tax if working.
+yes the heirlooms would carry over, it holds no playable 
+or sellable items, only hold the past heirlooms.
 
-on the personal tax, we should just check if they are
-saving accross the board. there should be growth. if we 
-need we can adjust by income lvl, but dont know if we'll 
-overcomplicate things 
-yes, while the player still holds property or business in
-the city it applies to the player. and the vault and warehouse 
-cant be sold...
+the pkayer can not keep city business, its all NPC's,
+the player can never buy it back. only nhs, if the player
+choose not to sell the first ones, it will be on sale
+for NPC's to buy on new playthrough. outside businesses
+can still feed the warehouse and vault. but mod detection
+and intergration of those spesific mods will have there
+own section.
 
-all player stock is zero, nhs must be acquired normally. even
-if upgraded already. the vault and warehouse can be bought there
-after, will stay built, but it will be empty. inly collected and 
-what can be purchased from the city can be added in the beginning,
-no businesses yet except for 1 nhs. yes he would need to buy each.
-calculated in the same way as per normal. think it was a base price
-plus a prifit calculation? only the heirloom museum he would own.
-that would make personal tax applicable for the city. even the player
-home he would need to purchase.
-
-when the player starts its presumed the previous character is dead,
-the estate would maybe pay the pay the player out an amount of 5000
-septims with the deed for the family heirloom museum. and the deed
-will update in the city. the npcs should be the same
-and continue where left off. maybe an additional file
-to load on new game if the continuation is chosen.
-
-yes the city should publish yearly. but the shops and businesses can 
-do it on death or ownership change. which should be noted within the 
-book. and no dates in the books, only month and day for example. only
-heading has dates for backdating.
-
-the thane title can only be obtained when everything in the city
-has been built, excluding homes and the player completed 10 city
-quests.
-
-think i covered all? did it create more questions?
-did i miss something?
-
+how do we look now? can almost end this section?
