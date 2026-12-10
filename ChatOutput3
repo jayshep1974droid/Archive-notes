@@ -1,80 +1,38 @@
-something i missed, if the citizen thats questioned
-where no proof is concluded, those citizens can try again if nothing comes 
-from it. nobody shows up to stop the corrupted. say a 2 week wait, because 
-traveling effects response time. 
-on the nhs exposure, the player gets a quest from them directly(player company)
-and then exposes them to the yarl via quest because he has the letter. then assassination 
-contract. the player cant kill city NPC's. 
+ok, presuming we are mostly complete and going to run
+through some quests and storyline. for now presume we have
+the books done for the dialog, voices done and tts is working
+100%. lets try to fit, look for gaps, plots and twists regarding
+quests and mod storyline.
 
-we can use the native suspicion engine native to the game for the citizens to realise
-corruption? so speaking about cetain things, doing certain things ext,
-or how does that system work?
+we should change to start, i will suggest the storyline, but you
+need to keep track of a few things as we go if it can fit and is 
+relevant, can it fit lore which will include naming, does it create
+oppertunity for a dynamic stortline for misleading the player, 
+shocking the player, making the player regret and so on. i have 2 
+ready, i would say between 60 and 70% of players try to play the 
+good guy first. using stats, like innocent kills and if you page 
+to that stat info it will name everyone with what you gained. type
+of silent riminders, how much reputation you lost, how people treat
+you diiferently and and and, there is even a few NPC's that would bring
+it up in conversation. pressure to be good, but... he will never know the
+corruption thats been going on in the "back", and is the point of no return 
+for the mod questline. they end up helping the actual bandits, the yarl was
+the real leader, few quest before they killed he's second in command
+at the bandit camp. big jail scene. the other is an alternative depending
+on choices. recieves the quest from the yarl to go destroy the bandit camp
+and kill the leader, no jail for him, too dangerous. when he gets there they
+dont register as enemies, they all tell him the same thing. <bandit leader name>
+is waiting inside for you sir. he/ she ends up giving you diaries and books
+that proves your father started to camp after, what he says "imperials" kidnapped
+you to find you. 
 
-and if the player missed the quest to convince the investigator, there would be the traveling
-time back for him before a force can be sent.
+but lets start with the beginning, nhs delivery horse reaches you by that first available
+mine's ramp on you right coming from helgen towards riverwood. will check name, not the
+riverwood one. anyway, he greets by name and should be a spoken msg that says to find him
+in that mine. they must not attack on sight, the smith at the forge is the first trigger.
+its a good start i think, we can let have its own short questline inside, ending with the
+player making and placing our first vault chest.
 
-if our city is attacked, only 30% gaurds lost at most before they surrender and the still
-good gaurds wont take part in the defence. also, because those that put in charge is "good"
-men. the gaurds that has family wont be executed but will stay jailed for a year and will have
-a criminal record. that can be seen if they hold a position of power again which will have a 
-immediate suspicious effect. any who survives, holds a position again because of the player will
-have a immediate action from a city that recieves a corruption letter. would we be able to track 
-criminal records? will be a good addition to history.
+how is that? are you ready?
 
-the dialog when the player investigate would be dependant on personality and if the right dialog
-choices is not made, they will try again or continue the exposure.
-
-and except for the player bloodline and those that would automatically (naturally) survive, we
-should add 2 bloodline that must survive even if the player chooses multiple playthroughs.
-a warrior family and a political family. they will have kids.from here im using examples because i 
-dont know exactly how the current system can accomodate it and it difficult to explain. so lets say
-each citizen has a good and bad counter maxed at 100. for those that come in as adult can be categorised
-by using their personality. for born kids, they will have a combination of their parents traits and 
-their good or bad counter will calculate the same. the difference is they get a extra 5 points if the 
-parents are 1 good and 1 bad to their stronger side. and a additional 2 per year until adult. where if
-there are parent combination on one side only, they will get 10. the player can corrupt any citizen under
-the 75 point range. up to 50 it can be done via conversation when dialog is available. between 50 and 75 the
-only way is to get them to work for him. delivering goods, stolen, without their knowledge and need 5
-deliveries of proof for a legal(good) city to send them to jail. each delivery will remove 5 points. jail
-will remove 10. so on exit, the player will be able to control them. with these additions, it the city itself
-would naturally work against corruption. corruption will also decrease with good city events, winning the 
-competition, defeatung the raiders. between 2 and 5 depending on the personality. it will also determine what 
-jobs the kids will be good at. if a warrior parent has a 2nd generation warrior 10% buff to warrior skills will
-be added. and will accumulate up to gen 4, so 30%, and then stay there if the next is warrior. if not it will 
-drop by 10% each one that is not. this counts for all fields and jobs.
-
-secondary and there after if another city frees our corrupted city, the prisoners would be taken to their city 
-jail. which removes the opportunity for the player to break them out, have them release because of family, or corrupt
-a gaurd to let them escape. yes that would be possible the first time by dialog, distraction, (and this is where 
-i change my mind and say the bandits stay bad), use the bandits to attack close to the prison to distract the gaurds
-so the player can pick the lock. a small or wrong attack wont give enough time. note that the placed officials can also
-be corrupted, captured by bandit or killed by a raid. they will come to the city to investigate but no evidence, and proof 
-of death is the only outcome... for now... then they will replace the yarl with their choice and add a gaurd spy. from here
-the player wont be able to speak about any criminal things within the city inder any conditions. including trying to corrupt
-a gaurd or set someone up using a stolen goods delivery. if the player has stolen good anywhere in the city and he's suspicion 
-is higher than 50 it will trigger a search on player property. so the player can be locked up, which is not the bad part. the
-bad part is he's property would not be accessable ditlrectly even on escape, only through the spell we created, the only way out
-is using the bandits and shifting the blame.
-
-flipping the city back is a questline that will take you to telhe city hunters and fisherman only one is needed and will ask proof
-before assisting you. you will visit a few people, asking and offering to pay a bounty for evidence that will land you a contract
-on your head and a brotherhood attack, that will lead you to hes hideout where you will find a note to giva as proof. from there the
-same will happen than normal, hunter sends a letter to a city and the process starts. and from there the player would have to identify
-rhe corrupt people, report it so they get locked up. remember, nothing is in stone already, im playing it in my head and saying it as i
-see it. it can go a bit left or right but its the main path for now.
-
-also take note that after you kill the bandit leader, when its possible, the camp becomes yours
-and you can use them in good or bad.
-
-for the player corruption, killing any "good" animal, pets, horses, farm animals, birds and chickens removes 1 point, every person adds 1 
-point. the exception on people follows. on bandit camps the player followers stops attacking when the bandit leader kneels, the player 
-should be able to take him to jail, marking the quest as complete if possible? that will add nothing, if the player chooses to kill him/her
-everyone of the bandita followers that was killed adds 1 point each. for stolen goods we will you total value stolen. every 200 septims adds
-1 point. every innocent person killed even by accident adds 5 points. not sure if good is up or down anymore.🤣 completing a quest for bad adds 
-10 points on completion and visa versa. choosing not to help adds 5, so if someone asks for a healing potion and you have some but choose not
-to give it type of senarios.
-when you are in a bad faction, it automatically adds 15. but gets removed if you end up taking over the faction and you are a good guy. with the
-deity quests it would depend on what the deity's clasification is.
-
-not sure what i covered. lets see how this fits first?
 
