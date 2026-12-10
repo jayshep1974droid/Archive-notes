@@ -1,51 +1,15 @@
-looks very good!!
-and something else starts in the mine. something hidden
-from the player, it will never be mentioned anywhere in 
-the mod. it is small questlines to some (easter eggs) so 
-to speak. if we can check if the player chose certain dialog 
-options. if he "read" and have all the available "information"
-on a subject quest starts and gives you information to the next
-point, no markers. it wont be that difficult, there would be NPC's 
-that can guide him as well, because the quest start made various
-dialog options open.
+brilliant!
 
-but from the mine the smith will send you on a quest to go buy copper
-for for you to make the lock for your chest, from the smith in whiterun.
-specifically, he mentions him by name. there is a nhs outside whiterun.
-as the player walks into a radius the nhs must walk toward him, getting
-closer the player hears, no, no, no, no, its not possible, last part is
-when hes infront of the player. can we use the same effect the they stop the
-player to deliver letters? then turns around and walks back to the stall.
-no interaction with the player, just a not now as he continues. walks straight
-up to the rider and to in any direction, the rider gets on the horse and rides 
-off. horse too fast, if out of player sight it can dissapear.
+the easter egg will have a log in quests, it will give
+info only. a short summary of what you read and the conclusions,
+the might be more than 1. it will also update, if there is more 
+information he reads what is applicable. and nhs reactions will fall
+under that. its an automatic hint because he sees it, and words tell
+him he might have recognised him. think i forgot to say that. sorry.
 
-if it doesn't trigger for what ever reason, the smith in rhe mine will send
-you there to find out why they havent delivered his copper yet. which was because
-the first one that brought the msg to you also recognised you and has fled
-never delivering the msg. 
+and then the sales dialog, we offer xxx with no chest and xxx and yyy
+if the chest is available if nothing was chosen before. otherwise only
+yyy would be available on chest completion.
 
-so we will have to make the deliver before the mine, far enough for the player 
-not to see where he comes from, so to say. 
-
-also, the nhs cant directly trigger. the player can still use them and they will be
-one at every major city. riften, whiterun,
-windhelm, solitude and markarth? right?
-each sight itself if not connected by the vault is 200 per site. he can access it anywhere
-but a different sute will cone and do the collection. delays on being able to access it again.
-
-so for the city mod and the full vault functionality the mine is the first step.
-when vault is built the extra dialog opens to take the upgraded package on the space you have
-available. the mine chest say 2000 weight. in the same starter items we decided 
-
-mine quest 1 aquire mine deal
-chest quest 2 get copper, build chest
-mine quest 3 send to check on nhs
-nhs quest 4 (next)
-
-the dialog must still be written, and for various personalities. 
-so we need to clearly plot each, so we can easily see what emotion or tone is required
-for voice by the dialog written. there are voice requirements to create question for the
-player. that suggest there might be something there. 
-
-and before i ramble on, ill check in an see how we doing?
+from here look at what line we have with nhs? what was the initial line
+if progression?
