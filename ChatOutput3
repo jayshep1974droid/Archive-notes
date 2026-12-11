@@ -1,22 +1,14 @@
-the basic package has no upgrades. this package is nhs specific the vault
-itself is not nhs at all. only supported by them for pickup and delivery.
-the "storage support" from them is only there till the vault is built. its no use we
-create and track 2 systems that run and track the same thing. so if the vault is built
-the nhs "storage" support will be gone.
+the vaults capacities does not change on this available upgrade,
+it will only hold more products. 50 for each food ingredient, even if the farm doesn't 
+grow it. nhs will do pickup form the farm until the treasury is done.
 
-the stage 1 vault, which at this atage would be one chest in the the mine, will have the following caps.
-all 5 available city sites will support it. it will have no cost because the smith will give you everything including the lick after you went to buy the copper needed. he will even gove you the cash for it.
-200 ingots, 200 ore, 100 leather, 100 pelts, 5000 septims, 50 jewels, 25 jewelry pieces, 50 soul gems, 50 books, 25 animal items, 20 campfire items if present, a single tool placing for each tool, unlimited documentation.
-the books will be books only, no journals, note or anything else. the documentation will be personal journals, property deeds, and any of our mods docs thats created for tracking that the player needs to hold.
+copper is the metal use to create locks.
 
-the next upgrade, stage 2 of the vault will have the following requirements
-nhs stall in falkhearth, and a farm. quest is given by the smith to go see a farmer that lost he's farm in falkhearth inn, where he tells youwhat happened and that a nhs representative gave him an option to have a stall in
-the city but he doesnt have the money.
-nhs stall, 200 septims, 10 firewood, 2 copper, hiring a stall manager and delivery person with horse.
-farm, you will travel with the farmer to a site he deemed as perfect for a farm. (city farm site) 
-small farm house, 200 septims, 5 logs, 10 fire wood, 4 copper and 5 iron
-farmland, 10 wood for the fence.
-the plant plots will be 10 and the basics will be 6 potato, 2 leek and 2 cabbage with garlic in the house.
+think we have pricing done for deliveries, not?
+the first section at least?
 
-lets look at that for now and see what is outstanding to
-get to this point?
+the hired staff would be generated, background NPC's so to say even if pickup and drop off is seen. 
+wont be citizens, only the 2 that will be based at the city would be citizens. the others dont need
+to be included in other systems.
+
+is that ok, did i miss something?
