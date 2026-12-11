@@ -1,16 +1,23 @@
-the first nhs package activation is maybe 100 septims.
-the farmer will only run the farm, the farmer will randomly 
-fall in tier 1 or 2 farming competency so to say when generated.
+few points, the nhs at our city will be the same as the hunters. they wont
+pay personal tax unless they buy a home in our city because they wont be citizens 
+until then. but the player will pay business tax on the business when he aquires the
+nhs business. 
 
-all NPC's will be visible at the nhs stalls. i call all NPC's that would not be
-citizens background NPC's because they are not included in the other systems.
-but the rules of picking up and dropping off stays as previously decided.
+because we might have to come back and asjust things to accommodate what is coming 
+we wont save logs continuesly. i will rather ask periodically. i will prevent some 
+duplication and file bloat. so im not saving the log given.
 
-farm capacity is the same as the vault food ingredient capacity, and the farmer will
-try and sell you the overflow, because we dont want to deduct septims automatically 
-for various reasons it will be a quest marker for the player. the player can ignore it 
-untill he has the septims available, but the farmer will stop farming until the player buys
-the overflow. quest requirement to move on. in that same dialog after the purchase the farmer
-will suggest creating an ingredient or food stall or a grossory with kitchen shop to handle the overflow.
+when the player walks away, cant run or fast travel only walk. an "internal" dialog will
+play deciding the logic and deciding on the shop, not a stall, for a better future growth.
+basically only to introduce the internal dialog used by the mod.
 
-this is where the next stage starts. so everything should be covered up to this stage?
+it will also unlock optional quests, expand food manufacturing "industry" wich will open a option for a
+secondary farm for outstanding food ingredients, a meat farm, a milk eggs and apiary farm, a 
+hunters camp and a hatchery. they will stay optional untill built. it will automatically 
+update the vault with the new available product space. only for new products for the vault.
+capped at 50 per product. not sure if we have other amounts in place ay the moment? the farm
+will hold the same as the vault of these new products. example the animal items already have 
+a single limit. the hunters camp limit will be the same. raw meats will be grouped and fish will
+be grouped.
+
+everything should fit, anything i missed before we move on?
