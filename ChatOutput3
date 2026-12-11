@@ -1,23 +1,28 @@
-few points, the nhs at our city will be the same as the hunters. they wont
-pay personal tax unless they buy a home in our city because they wont be citizens 
-until then. but the player will pay business tax on the business when he aquires the
-nhs business. 
+animal items have a shared 25 cap at this stage. there is no
+cap per animal item
 
-because we might have to come back and asjust things to accommodate what is coming 
-we wont save logs continuesly. i will rather ask periodically. i will prevent some 
-duplication and file bloat. so im not saving the log given.
+and yes, as soon as the monologue completes the restrictions are
+automatically released.
 
-when the player walks away, cant run or fast travel only walk. an "internal" dialog will
-play deciding the logic and deciding on the shop, not a stall, for a better future growth.
-basically only to introduce the internal dialog used by the mod.
+none of the previous food ingredient caps changes. it only adds those
+that is not available in the vault before the building.
 
-it will also unlock optional quests, expand food manufacturing "industry" wich will open a option for a
-secondary farm for outstanding food ingredients, a meat farm, a milk eggs and apiary farm, a 
-hunters camp and a hatchery. they will stay optional untill built. it will automatically 
-update the vault with the new available product space. only for new products for the vault.
-capped at 50 per product. not sure if we have other amounts in place ay the moment? the farm
-will hold the same as the vault of these new products. example the animal items already have 
-a single limit. the hunters camp limit will be the same. raw meats will be grouped and fish will
-be grouped.
+the "grossory" store will be, 10 sawn logs, 10 wood, 2 copper, 5 iron, 5 stone
+and 500 septims. when the player finished purchasing the logs a monologue 
+runs where he realises that he would need a mill for logs and a stone quary to make
+building go quicker and auto exit the monologue.
+when the building is complete, it will carry 50 of all food ingredients. the vault would 
+be updated to carry all cooked and baked goods at 20 per dish.
+and activate a buildung quest where the player will go to nhs to send an invitation to the
+smith to come to him, traveling applies as always.
 
-everything should fit, anything i missed before we move on?
+when the smith arrives a speak to quest becomes available to speak to him. the player will ask
+what he would need to make building in the area quicker and easier, stating he's realisation 
+about the sawn logs. he will advise a iron mine copper mine(corundum) and the mills. but warns 
+space will be the problem or challange rather. (flour mill is required to make straw)
+
+seperate note, the flour mill needs to be part of the optional food buildings, it will move from 
+optional to required with the mines and sawn log mill. for the next stage. the player warehouse will
+become available as optional from this point.
+
+just check for us that up to this point all makes sense. what did i miss up to here?
