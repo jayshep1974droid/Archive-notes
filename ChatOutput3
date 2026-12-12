@@ -1,22 +1,11 @@
-not 2000 capacity, 2000 septims for payment for
-the delivery. only if there is capacity.
+we will need to be carefull and rather use a formula for the timing on
+restock keeping our 2 speed. for example, every citizen will be eating
+2 meals a day. if the production is to slow, the people wont get food and ends up 
+eating the ingredients.
 
-remeber a stock request for a recipe goes to the manufacturer
-so to say. everything the shop uses to produce, or the item preduceed
-is carried in stock. they only seel overflow ingredients but sell all produced stock.
-so like wheat is grown at the mill, so the alchemy farm doesnt need to.
+so the demand has to be checked on section of items, the gear demand is not a continues 
+high amount, so they can be slower amd cost more. whereas the food should be quick and 
+short. there must be enough growth available when upgrading the supply like farms. additional 
+slots and worker. the shop produces more food or potions.
 
-we can have multiple ways, the apiary is available, everything is available, the city
-sells to itself first.
-
-your door logic makes sense, and additional upgrade will add the relevant logic for
-that update.
-
-in the end, we dont need single items in two different places. so when the smith is 
-upgradee to make tents for example, the request to fill the shop stock on those requirements
-will already start being filtered out of the matching storeroom, and the storeroom will fill
-using a time delay to restock. 2 speeds maybe, easy or small to difficult and big. the "smith" 
-"making" it for example.
-
-or have we decided something there already?
-
+and i lost where we are again...
