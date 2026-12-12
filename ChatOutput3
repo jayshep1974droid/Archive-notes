@@ -1,24 +1,22 @@
-yes it feed the 2 main warehouses. so i think we should
-put a 2000 buffer on the player and city warehouse that is reserved
-for incoming deliveries. and topped up if available.
+not 2000 capacity, 2000 septims for payment for
+the delivery. only if there is capacity.
 
-think we should secure income a bit better first, at the moment we only
-have a grosser.
-so blacksmith is important and should slot in before the first shop is
-built. and some logic, every building needs doors, so 3 per door, 6 per double
-door x the amount of doors decided. most will have single door and warehouse
-will have another(on upgrad). trap doors count. a lock per door also applies.
-main building 200 nails, warehouse 100 nails. farms need one of the ingredients 
-for each plant they are growing. the fisherman will add species as they "catch" them
-to the harchery. and add 50 clay to farms and the grosser.
+remeber a stock request for a recipe goes to the manufacturer
+so to say. everything the shop uses to produce, or the item preduceed
+is carried in stock. they only seel overflow ingredients but sell all produced stock.
+so like wheat is grown at the mill, so the alchemy farm doesnt need to.
 
-the blacksmith is 1000 septims, 50 logs, 100 wood, 150 stone, 100 clay and a hammer
-it will hold the same as the vault/ warehouse.
+we can have multiple ways, the apiary is available, everything is available, the city
+sells to itself first.
 
-on the alchemy farms we have to decide how we going to devide. the Alchemist must make
-the following first, health potions, stamina and magica potions, poisons, fortify potions
-excluding alchemy fortify potions. so we have to start with at least the first 3. 
-healt/stamina/magica. how many ingredients is that? that should be the first alchamy farm
+your door logic makes sense, and additional upgrade will add the relevant logic for
+that update.
 
-lets check in and settle before we move on. does this create more questions, how are we looking
-so far?
+in the end, we dont need single items in two different places. so when the smith is 
+upgradee to make tents for example, the request to fill the shop stock on those requirements
+will already start being filtered out of the matching storeroom, and the storeroom will fill
+using a time delay to restock. 2 speeds maybe, easy or small to difficult and big. the "smith" 
+"making" it for example.
+
+or have we decided something there already?
+
