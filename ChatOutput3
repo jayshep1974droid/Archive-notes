@@ -1,34 +1,24 @@
-it looks perfect, just make sure we know where the dialogues 
-are. we will go through those at the end.
+yes it feed the 2 main warehouses. so i think we should
+put a 2000 buffer on the player and city warehouse that is reserved
+for incoming deliveries. and topped up if available.
 
-the we need to plot the city upgrades, when they available and cost
-the same with the outstanding buildings. with the piest and gaurd in council
-the barracks and temple would be available. jail, defence towers and wall is
-dependant on barracks. in that order. then execution block area and the 
-fighting square. orphanage and cheap housing will fall under the priest.
-so far...
+think we should secure income a bit better first, at the moment we only
+have a grosser.
+so blacksmith is important and should slot in before the first shop is
+built. and some logic, every building needs doors, so 3 per door, 6 per double
+door x the amount of doors decided. most will have single door and warehouse
+will have another(on upgrad). trap doors count. a lock per door also applies.
+main building 200 nails, warehouse 100 nails. farms need one of the ingredients 
+for each plant they are growing. the fisherman will add species as they "catch" them
+to the harchery. and add 50 clay to farms and the grosser.
 
-and want to add a few recipies
+the blacksmith is 1000 septims, 50 logs, 100 wood, 150 stone, 100 clay and a hammer
+it will hold the same as the vault/ warehouse.
 
-the vault is still at stage 1 package
-and the buildings the city will build will add items that has to fit
-somewhere with caps. the city warehouse cap upgrade will be the same as the 
-players. and will open up at the same time i think? do we have requirements
-for the vault cap upgrades?
+on the alchemy farms we have to decide how we going to devide. the Alchemist must make
+the following first, health potions, stamina and magica potions, poisons, fortify potions
+excluding alchemy fortify potions. so we have to start with at least the first 3. 
+healt/stamina/magica. how many ingredients is that? that should be the first alchamy farm
 
-nhs carry cap upgrades?
-
-there us 5 or 7 unique fishing rods, they fall under tools but we should
-keep a spesific place for each under tools in the vault.
-
-bulk pakaging, and the bandit camp still needs to be discussed
-stolen goods will fall in there as well.
-
-and then discuss where we going to use load doors
-
-
-identifying close mines, specific animal and fish locations for camp locations,
-
-soft detecting selected mods, i got a few ideas
-
-and im sure im missing some details?
+lets check in and settle before we move on. does this create more questions, how are we looking
+so far?
