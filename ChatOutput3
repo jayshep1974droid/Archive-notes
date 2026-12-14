@@ -1,30 +1,17 @@
-lets make a list of what comes next,
-the player built progression and good 
-questline. the city is handed over and will
-be built. the player just finished the handover
-and is titled as the city founder. treasury and
-watehouse still at stage 1 i think.
-npc aging dynamic
-player gaurds
-player staff
-player house
-player wall defence (buildings will run alongside the wall)
-and will add 1 tower and a veranda that overlaps the wall
-player wife, child dynamics and limits
-player council interactions
-player city interactions
-player businesses 
-player city quests
-player un vanilla quested mines, dungeons and caves quests
-player un vanilla quested worthwhile relic/enchanted gear/rare books quests
-spy network quests
-created player side quests
-player main mod quest.
+good morning, had a vit of a tumble yeaterday but all
+good now. just a bit sore. just funny how a daily proccess 
+that is supposed to be drilled into me already can drastically 
+change your day because of a miss step. but yeah, thats how it 
+is, lets continue.
 
-i finished the basic nhs stall with chest and 2 chairs.
-placed them infront of whiteron, windhelm and solitude.
-did 3 seperate saves, miving them to a nhs folder and
-renaming them NHSWhiterunStall, NHSWindhelmStall and NHSSolitudeStall
-
-please create a log file update or save for a restart
+the quickest thing we can finish is aging, the lifespan is between
+75 and 120 year.
+so if an npc is not killed in combat, their base health will start 
+depleting randomly, between 5 and 10 points per x amount of time.
+until they die. this has not been set in stone, it should be calculated 
+on average over 75 to 120 period. not sure how to randomise something
+like this. and with this we still have to do the baby item-child-young 
+adult-adult line. if thats possible in some way. and those time periods.
+including "pregalnacy", no visual required for now. 
+not sure what else fall into this category.
 
